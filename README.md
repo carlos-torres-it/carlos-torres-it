@@ -15,7 +15,7 @@ Become a skilled IT Support / HelpDesk professional.
 - IT Troubleshooting
 - Technical Documentation
 
-## Technical Interests
+## 🧰 Technical Interests
 - Linux Administration
 - Windows Server
 - Networking
