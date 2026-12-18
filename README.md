@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hello, I'm Carlo Torres
 
-<!--
-**carlos-torres-it/carlos-torres-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Support Student | Aspiring Systems Administrator
 
-Here are some ideas to get you started:
+I'm currently studying Information Technology and building practical skills to start my career in IT Support.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Current Goal
+
+Become a skilled IT Support / HelpDesk professional.
+
+## 📚 Currently Learning
+- Linux Operating Systems
+- Window Operating Systems
+- Networking Fundamentals
+- IT Troubleshooting
+- Technical Documentation
+
+## Technical Interests
+- Linux Administration
+- Windows Server
+- Networking
+- Power Shell and Bash
+- Cybersecurity
+
+## 💻 Projects 
+Currently building my IT portfolio through practical labs and documented projects.
+
+## 🚀 Career Roadmap
+HelpDesk -> SysAdmin -> Cybersecurity
+
+## 📍Location
+Dominican Republic
